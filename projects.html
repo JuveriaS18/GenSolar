@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenSolar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+     <!-- hello section -->
+    <section style ="background-color: #105666;">
+        <!--div class="container"-->
+           <div class="hello" >
+                <div class="row" style="margin-left: 30px; margin-right: 30px;">
+                    <div class="col-lg-6">
+                        <i class="fa-solid fa-location-dot"></i><span>RK Complex, Bharuch , Gujarat</span>
+                        <i class="fa-solid fa-clock"></i><span>Mon - Sat 9:00 AM - 7:00 PM</span>
+                    </div>
+                    <div class="col-lg-6" style="text-align: right;">
+                        <i class="fa-solid fa-phone"></i><span>+91 9834567890</span>
+                        <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i><span>|</span></a>
+                        <a href="https://x.com/"><i class="fa-brands fa-twitter"></i><span>|</span></a>
+                        <a href="https://www.instagram.com/?hl=en"><i class="fa-brands fa-instagram"></i><span>|</span></a>
+                        <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        <!--/div-->
+    </section>
+
+     <!--Navbar section-->
+
+    <header>
+        <div class="row">
+            <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid">
+                        <a class="navbar-brand d-flex align-items-center" href="#about">
+                        <img src="images/logo.png" alt="GenSolar Logo" height="45">
+                        <span class="ms-2 fw-bold">GenSolar</span>
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                        </button>
+            
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="service.html">Service</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="pricing.html">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="contact.aspx">Contact</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="team.html">Team</a></li>
+                            <li><a class="dropdown-item" href="Career.aspx">Career</a></li>
+                            <li><a class="dropdown-item" href="review.html">Testimonials</a></li>
+                            <li><a class="dropdown-item" href="history.html">History</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="awards.html">Awards</a></li>
+                        </ul>
+                        </li>
+                       
+                    </ul>
+                    </div>
+                    <div class ="btn1" >
+                    <a  href="contact.aspx">BOOK NOW <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </nav>
+            </div>
+        </div>
+    </header>
+
+    <!--Hero section-->
+    <section>
+        <div class="containerX">
+            <div class="hero">
+                <div class="hero-img col-lg-12" style="width: 100%; height: 500px; overflow: hidden;">
+                    <img src="https://etimg.etb2bimg.com/photo/121928138.cms" alt="Hero-image"  class="img-fluid"><br>
+                </div>
+                <div class="hero-text" >
+                    <h1>OUR PROJECTS</h1>
+                    <h4>Transforming Energy Needs with Innovative Solutions</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Our Projects-->
+    <section class="wow animate__animated animate__fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.2s" data-wow-offset="100">
+        <div class="container">
+            <div class="projects">
+                <div class="top">
+                    <h4 style="color:rgb(89, 181, 47); text-align: center; font-weight: 700;">Our Projects</h4>
+                    <h2 style="text-align: center;font-weight: 700;">Visit Our Latest Solar And Renewable Energy Projects</h2>
+                </div>
+                <div class="category mt-2 mb-3 flex">
+                    <!--<div class="collapse navbar-collapse" id="navbarSupportedContent">-->
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 flex">
+                        <li class="nav-item">
+                        <a  id="project" onclick="showAll()">All</a>
+                        </li>
+                        <li class="nav-item">
+                        <a  id="res" onclick="residential()">Residential</a>
+                        </li>
+                        <li class="nav-item">
+                        <a id="com" onclick="commercial()">Commercial</a>
+                        </li>
+                        <li class="nav-item">
+                        <a id="ind" onclick="industrial()">Industrial</a>
+                        </li>
+                    </ul>
+                    <!--</div>-->
+                </div>
+                <div class="row flex">
+                    <div class="col-lg-4 mt-3 project res">
+                        <div class="cardX flex">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEvtrUMsaA5PBOlj_iEJ2kgbrySxwXOBd9g&s" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5 >Home Solar Installation <br> – Bharuch</br></h5>
+                                <p >Efficient rooftop solar setup for a modern home.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 mt-3 project com">
+                        <div class="cardX flex">
+                            <img src="https://dn5z2jafg7hv0.cloudfront.net/blog/wp-content/uploads/2022/09/14160426/industrial-solar-panels.jpg" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5>Office Building Solar Setup <br> – Ahmedabad</br></h5>
+                                <p>Cost-effective solar system for office energy needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 mt-3 project res">
+                        <div class="cardX flex">
+                            <img src="https://bluebirdsolar.com/cdn/shop/articles/solar-systm-instllation-cost_b6186e7d-5879-4dcb-a5de-e7e7dbc818fa.jpg?v=1769162888" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5 >Smart Villa Solar System <br> – Surat </br></h5>
+                                <p >Advanced solar solution for luxury residential livings.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 mt-3 project ind">
+                        <div class="cardX flex">
+                            <img src="https://sc0.blr1.cdn.digitaloceanspaces.com/article/152488-xlpmzfrlql-1608903203.jpg" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5>Factory Solar Plant <br> – Ankleshwar</br></h5>
+                                <p>High-capacity solar installation for industrial operations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 mt-3 project com">
+                        <div class="cardX flex">
+                            <img src="https://5.imimg.com/data5/SELLER/Default/2024/9/448073905/GL/RG/IV/143145378/shopping-mall-solar-panels-services.jpg" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5>Shopping Complex Installation <br> – Vadodara</br></h5>
+                                <p>Large-scale solar solution for commercial usage.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 mt-3 project ind">
+                        <div class="cardX flex">
+                            <img src="https://www.solaralliance.com/wp-content/uploads/2021/06/iStock-1203971023-min-scaled.jpg" class="card-img-top" alt="solar-panel">
+                            <div class="cardX-body">
+                                <h5>Warehouse Energy System <br> – Vapi</br></h5>
+                                <p>Reliable solar power system for storage facilities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Contact form-->
+    <section class="wow animate__animated animate__fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.2s" data-wow-offset="100"> 
+        <div class="containerX">
+            <div class="contact">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="contact-img">
+                            <img src="https://indiansolarsolution.com/wp-content/uploads/2024/12/Untitled-11247.png" alt="Contact-Image" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="contact-info">
+                            <h4 style="color:rgb(89, 181, 47);">Free Quote</h4>
+                            <h2 style="font-weight: 600;">Get A Free Consultation!!</h2>
+                            <p>Have questions or ready to switch to solar? Get in touch with GenSolar today. Our team is here to guide you with the best solutions tailored to your energy needs.</p>
+                             <div class="contact-btn mt-2">
+                                <div class="row">
+                                    <div class="col-lg-6"><a href="pricing.html" class="btn4 wow animate__animated animate__fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.6s" data-wow-offset="100">Pricing Plans</a></div>
+                                    <div class="col-lg-6"><a href="contact.aspx" class="btn4 wow animate__animated animate__fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.6s" data-wow-offset="100">Contact Now</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Reviews-->
+
+   <section class="review1"  style="background-color: rgb(246,247,248);" class="wow animate__animated animate__fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.2s" data-wow-offset="100">
+    <div class="container">
+        <div class="review">
+            <div class="top">
+                <h4 style="color:rgb(89, 181, 47);font-weight: 700;">Testimonial</h4>
+                <h2 style="text-align: center;font-weight: 700;">What Our Clients Say</h2>
+            </div>
+        
+        <section class="testimonial-section ">
+            <div class="container text-center">
+
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <!-- Testimonial 1 -->
+                    <div class="carousel-item active">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                        <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p>"GenSolar provided excellent service and a smooth installation process. Highly recommended!"</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Amit Patel</h5>
+                        <small style="text-align:center;">Home Owner</small>
+                    </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="carousel-item">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                         <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p>"Professional team and great support. Our energy costs have reduced significantly."</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Riya Shah</h5>
+                        <small style="text-align:center;">Business Owner</small>
+                    </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="carousel-item">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                         <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p>"Very reliable and efficient service. The installation was quick and hassle-free."</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Karan Mehta</h5>
+                        <small style="text-align:center;">Factory Owner</small>
+                    </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="carousel-item">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                         <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p style="margin-top: 5%;">"The GenSolar team was highly professional and completed the installation on time. Great experience overall!"</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Rahul Desai</h5>
+                        <small style="text-align:center;">Home Owner</small>
+                    </div>
+                    </div>
+
+                     <!-- Testimonial 5 -->
+                    <div class="carousel-item">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                         <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p>“We’ve seen a huge reduction in our electricity bills after switching to solar with GenSolar.”</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Neha Sharma</h5>
+                        <small style="text-align:center;">Business Owner</small>
+                    </div>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="carousel-item">
+                    <div class="card p-4 mx-auto" style="max-width:500px;">
+                         <div class="logobg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <p>“Excellent service and support throughout the process. Highly recommended for solar solutions.”</p>
+                        <h5 class="mt-3" style="text-align:center;color:rgb(89, 181, 47);">Imran Khan</h5>
+                        <small style="text-align:center;">Shop Owner</small>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+                </div>
+
+            </div>
+        </section>
+        </div>
+    </div>
+   </section>
+
+   <!--dark mode toggle-->
+    <div class="mode">
+        <a onclick="toggleMode()" class="btn btn-dark">🌙 </a>
+    </div>
+
+    <!--Chatbot-->
+    <div class="chat-btn" onclick="toggleChat()">
+        <i class="fa-solid fa-comment-dots"></i>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="chat-header">
+            GenSolar Bot
+        </div>
+
+        <div class="chat-body" id="chatBody">
+            <p><strong>Solara:</strong> Hello! I'm Solara, your virtual assistant. How can I help you?</p>
+        </div>
+
+        
+        <div class="chat-footer">
+            <input type="text" id="userInput" placeholder="Type a message...">
+            <button onclick="sendMessage()"> <i class="fa-solid fa-circle-chevron-right"></i> </button>
+        </div>
+
+    </div>
+
+    <!--Footer section-->
+
+   <footer style="background-color:#105666;">
+            <div class="footer">
+                <div class="row mt-5">
+                    <div class="col-lg-3">
+                        <div class="address">
+                        <h4 style="padding-bottom: 10px;padding-left: 30px; color: rgb(246, 240, 240); font-weight: 700;">Address</h4>
+                        <ul type="none">
+                            <li><i class="fa-solid fa-location-dot"></i><span>RK Complex, Bharuch , Gujarat</span></li>
+                            <li><i class="fa-solid fa-phone"></i><span>+91 9834567890</span></li>
+                            <li><i class="fa-solid fa-envelope"></i><span>genSolar@gmail.com</span></li>
+                        </ul>
+                        <div class="ficons flex">
+                            <div class="ibg"><a href="www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a></div>                       
+                            <div class="ibg"><a href="www.X.com"><i class="fa-brands fa-twitter"></i></a></div>
+                            <div class="ibg"><a href="www.instagram.com"><i class="fa-brands fa-instagram"></i></a></div>
+                            <div class="ibg"><a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="quicklink">
+                        <h4 style="padding-bottom: 10px;padding-left: 30px; color: rgb(246, 240, 240); font-weight: 700;">Quick Links</h4>
+                        <ul type="none">
+                            <li><i class="fa-solid fa-angles-right"></i><a href="about.html">About Us</a></li>
+                            <li><i class="fa-solid fa-angles-right"></i><a href="contact.aspx">Contact Us</a></li>
+                            <li><i class="fa-solid fa-angles-right"></i><a href="service.html">Our Services</a></li>
+                            <li><i class="fa-solid fa-angles-right"></i><a href="term.html">Terms & Conditions</a></li>
+                            <li><i class="fa-solid fa-angles-right"></i><a href="support.html">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="project-gallery">
+                        <h4 style="padding-bottom: 10px;padding-left: 30px; color: rgb(246, 240, 240); font-weight: 700;">Project Gallery</h4>
+                        <div class="row">
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQEvtrUMsaA5PBOlj_iEJ2kgbrySxwXOBd9g&s" class="img-fluid" alt="solar-panel" ">
+                                </div>
+                            </div>
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://bluebirdsolar.com/cdn/shop/articles/solar-systm-instllation-cost_b6186e7d-5879-4dcb-a5de-e7e7dbc818fa.jpg?v=1769162888" class="img-fluid" alt="solar-panel">
+                                </div>
+                            </div>
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://dn5z2jafg7hv0.cloudfront.net/blog/wp-content/uploads/2022/09/14160426/industrial-solar-panels.jpg" class="img-fluid" alt="solar-panel" height="100px">
+                                </div>
+                            </div>
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://5.imimg.com/data5/SELLER/Default/2024/9/448073905/GL/RG/IV/143145378/shopping-mall-solar-panels-services.jpg" class="img-fluid" alt="solar-panel">
+                                </div>
+                            </div>
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://sc0.blr1.cdn.digitaloceanspaces.com/article/152488-xlpmzfrlql-1608903203.jpg" class="img-fluid" alt="solar-panel">
+                                </div>
+                            </div>
+                            <div class="col-lg-4 flex">
+                                <div class="img1">
+                                    <img src="https://www.solaralliance.com/wp-content/uploads/2021/06/iStock-1203971023-min-scaled.jpg" class="img-fluid" alt="solar-panel">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="news">
+                        <h4 style="padding-bottom: 10px;padding-left: 30px; color: rgb(246, 240, 240); font-weight: 700;">Newsletter</h4>
+                        <p style="font-size: 16px;color:rgb(193, 187, 187); text-align: left;justify-content: center;">Subscribe to our newsletter to get the latest updates on solar solutions, energy tips, and exclusive offers.</p>
+                        <div class="signup">
+                            <form>
+                                <input type="email" placeholder="Enter Email"><button value="Sign-Up">Sign-Up</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr style="color: rgb(193, 187, 187); margin-top: 30px; margin-bottom: 20px;">
+   </footer>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+   <script>
+       new WOW().init();
+   </script>
+    <script src="script.js"></script>
+</body>
+</html>
